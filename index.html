@@ -11,11 +11,19 @@
     <div id="firstJs"></div>
     <h2>Hi world</h2>
     <button type="submit" id="submit" onclick="alert('submit successfully')">
-      Submit
+        Submit
     </button>
 
+
+    <div>
+        <h1> <button onclick="increaseCounter()"> 👍 </button>
+            <span id="ncounter"> 0</span>
+            <button onclick="decreaseCounter()"> 👎 </button>
+        </h1>
+    </div>
+
     <!-- why is to place scripts just before the closing  tag ans: Scripts often interact with or manipulate HTML elements on the page. By placing the scripts at the end of the <body>, it ensures that all HTML elements have been parsed and are available in the DOM when the script attempts to access or modify them. If scripts are placed in the <head> or early in the <body>, they might try to interact with elements that haven't been loaded yet, leading to errors.  -->
-    <script src="./Function.js"></script>
+    <script src="./counter.js"></script>
 </body>
 
 </html>
