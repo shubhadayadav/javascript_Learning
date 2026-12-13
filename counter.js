@@ -76,4 +76,57 @@ function largenum(num) {
   return `largest number is ${largest}`;
 }
 
-console.log(largenum(numarr));
+// console.log(largenum(numarr));
+
+// let word = [
+//   "shubh",
+//   "apple",
+//   "amit",
+//   "apple",
+//   "Himanshu",
+//   "amit",
+//   "apple",
+//   "urmila",
+// ];
+let newWord = "madam";
+let count = {};
+// for (let i = 0; i < word.length; i++) {
+//   let word2 = word[i];
+//   console.log(word2);
+//   if (!count[word2]) {
+//     count[word2] = 1;
+//     // console.log(count[word2]);
+//   } else {
+//     count[word2] = count[word2] + 1;
+//     // console.log(count[word2]);
+//   }
+// }
+
+// console.log(count);
+
+// for (let i = 0; i < newWord.length; i++) {
+//   let word2 = newWord[i];
+//   if (!count[word2]) {
+//     count[word2] = "adding new";
+//   } else {
+//     count[word2] = "already exist";
+//   }
+// }
+// console.log(count);
+
+//  to check how many times that letter or word appears in array or string
+
+let samanList = ["sugar", "flour", "maida", "sugar", "rice"];
+let myName = "shubhada";
+let countchar = (word) => {
+  for (let i = 0; i < word.length; i++) {
+    let word2 = word[i];
+    if (!count[word2]) {
+      count[word2] = 1;
+    } else {
+      count[word2] = count[word2] + 1;
+    }
+  }
+  return count;
+};
+console.log(countchar(myName));
